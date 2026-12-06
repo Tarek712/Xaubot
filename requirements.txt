@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+websockets
+wsproto
+httpx
+numpy
